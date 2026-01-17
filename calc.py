@@ -1,5 +1,4 @@
 import math
-
 def calc_area():
         print("a. Circle")
         print("b. Square")
